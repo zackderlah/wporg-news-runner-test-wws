@@ -1,0 +1,1959 @@
+{
+  "site": {
+    "name": "The latest news about WordPress and the WordPress community",
+    "header": [
+      {
+        "type": "box",
+        "cls": "o o-h-h-0-0-bg"
+      },
+      {
+        "type": "box",
+        "cls": "o o-h-h-1-1-0-0-1-0-5-bg"
+      },
+      {
+        "type": "box",
+        "cls": "o o-h-h-1-1-0-0-1-0-6-bg"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-h-h-0-0-0",
+        "src": "/assets/svg-8689f09106.svg",
+        "alt": "",
+        "href": "https://wordpress.org/"
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-h-1-1-0-0-1-0-6-0",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "About",
+                "style": "color:rgb(255, 255, 255)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "bgimage",
+        "cls": "o o-h-h-2-0-bg",
+        "src": "/assets/55f3d3-search.svg",
+        "alt": ""
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-h-3",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " Get WordPress ",
+                "href": "https://wordpress.org/download/",
+                "style": "font-weight:700;text-decoration:none;color:rgb(255, 255, 255)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "menu",
+        "cls": "o o-h-h-menu",
+        "items": [
+          {
+            "label": "Showcase",
+            "href": "https://wordpress.org/showcase/"
+          },
+          {
+            "label": "Plugins",
+            "href": "https://wordpress.org/plugins/"
+          },
+          {
+            "label": "Themes",
+            "href": "https://wordpress.org/themes/"
+          },
+          {
+            "label": "Hosting",
+            "href": "https://wordpress.org/hosting/"
+          },
+          {
+            "label": "News",
+            "href": "/"
+          },
+          {
+            "label": "Merch ↗︎",
+            "href": "https://mercantile.wordpress.org/?utm_source=wordpress.org&utm_medium=header&utm_campaign=global-nav"
+          },
+          {
+            "label": "Get WordPress",
+            "href": "https://wordpress.org/download/"
+          }
+        ],
+        "icon": "/assets/menu-bars.svg"
+      }
+    ],
+    "footer": [
+      {
+        "type": "box",
+        "cls": "o o-f-f-2-bg"
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0-0",
+        "blocks": [
+          {
+            "tag": "ul",
+            "items": [
+              {
+                "runs": [
+                  {
+                    "text": "About",
+                    "href": "https://wordpress.org/about/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "News",
+                    "href": "/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Hosting",
+                    "href": "https://wordpress.org/hosting/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Privacy",
+                    "href": "https://wordpress.org/about/privacy/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0-1",
+        "blocks": [
+          {
+            "tag": "ul",
+            "items": [
+              {
+                "runs": [
+                  {
+                    "text": "Showcase",
+                    "href": "https://wordpress.org/showcase/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Themes",
+                    "href": "https://wordpress.org/themes/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Plugins",
+                    "href": "https://wordpress.org/plugins/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Patterns",
+                    "href": "https://wordpress.org/patterns/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0-2",
+        "blocks": [
+          {
+            "tag": "ul",
+            "items": [
+              {
+                "runs": [
+                  {
+                    "text": "Learn",
+                    "href": "https://learn.wordpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Documentation",
+                    "href": "https://wordpress.org/documentation/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Developers",
+                    "href": "https://developer.wordpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "WordPress.tv ",
+                    "href": "https://wordpress.tv/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://wordpress.tv/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0-3",
+        "blocks": [
+          {
+            "tag": "ul",
+            "items": [
+              {
+                "runs": [
+                  {
+                    "text": "Get Involved",
+                    "href": "https://make.wordpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Events",
+                    "href": "https://events.wordpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Donate ",
+                    "href": "https://wordpressfoundation.org/donate/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://wordpressfoundation.org/donate/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Merch ",
+                    "href": "https://mercantile.wordpress.org/?utm_source=wordpress.org&utm_medium=footer&utm_campaign=global-nav",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://mercantile.wordpress.org/?utm_source=wordpress.org&utm_medium=footer&utm_campaign=global-nav",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0-4",
+        "blocks": [
+          {
+            "tag": "ul",
+            "items": [
+              {
+                "runs": [
+                  {
+                    "text": "WordPress.com ",
+                    "href": "https://wordpress.com/?ref=wporg-footer",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://wordpress.com/?ref=wporg-footer",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "Matt ",
+                    "href": "https://ma.tt/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://ma.tt/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "bbPress ",
+                    "href": "https://bbpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://bbpress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "BuddyPress ",
+                    "href": "https://buddypress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  },
+                  {
+                    "text": "↗",
+                    "href": "https://buddypress.org/",
+                    "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-0-0-0-0-0",
+        "src": "/assets/svg-7fa123a9de.svg",
+        "alt": "",
+        "href": "https://wordpress.org/"
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-1-0-1",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " The WordPress® trademark is the intellectual property of the WordPress Foundation. ",
+                "style": "color:rgb(151, 154, 161)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-0-0-0",
+        "src": "/assets/svg-7921f6eb37.svg",
+        "alt": "",
+        "href": "https://www.x.com/WordPress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-1-0-0",
+        "src": "/assets/svg-bb531958b9.svg",
+        "alt": "",
+        "href": "https://bsky.app/profile/wordpress.org"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-2-0-0",
+        "src": "/assets/svg-d2c6136bd0.svg",
+        "alt": "",
+        "href": "https://mastodon.world/@WordPress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-3-0-0",
+        "src": "/assets/svg-7452a88e02.svg",
+        "alt": "",
+        "href": "https://www.threads.net/@wordpress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-4-0-0",
+        "src": "/assets/svg-f751bf9625.svg",
+        "alt": "",
+        "href": "https://www.facebook.com/WordPress/"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-5-0-0",
+        "src": "/assets/svg-a221af40c3.svg",
+        "alt": "",
+        "href": "https://www.instagram.com/wordpress/"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-6-0-0",
+        "src": "/assets/svg-662bd29bff.svg",
+        "alt": "",
+        "href": "https://www.linkedin.com/company/wordpress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-7-0-0",
+        "src": "/assets/svg-e7fd38c8a6.svg",
+        "alt": "",
+        "href": "https://www.tiktok.com/@wordpress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-8-0-0",
+        "src": "/assets/svg-4e5df5e5d8.svg",
+        "alt": "",
+        "href": "https://www.youtube.com/wordpress"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-1-1-9-0-0",
+        "src": "/assets/svg-44070ae1b7.svg",
+        "alt": "",
+        "href": "https://wordpress.tumblr.com/"
+      },
+      {
+        "type": "svg",
+        "cls": "o o-f-f-2-0",
+        "src": "/assets/svg-a31755cea4.svg",
+        "alt": ""
+      }
+    ],
+    "fonts": [
+      "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400&display=swap",
+      "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap"
+    ]
+  },
+  "pageContent": {
+    "/2003-04-publicity-and-validation": {
+      "key": "200304publicityandvalidation",
+      "bodyClass": "page-200304publicityandvalidation",
+      "footerClass": "site-footer f-200304publicityandvalidation",
+      "seo": {
+        "title": "Publicity and Validation | WordPress News",
+        "description": "Thanks to Christine for the links on Scriptygoddess and Big Pink Cookie. Christine is a MT user but has been a strong supporter from day 0, she’s even on the about page In other news the emba…",
+        "canonical": "https://wordpress.org/news/2003-04-publicity-and-validation"
+      },
+      "sections": [
+        {
+          "cls": "band b-200304publicityandvalidation-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-200304publicityandvalidation-c-3-0-1-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-0-1-2-1-0-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Categories",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "News",
+                      "href": "/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-0-1-2-1-0-0-1-0-0-1-0",
+              "src": "/assets/svg-87da38a224.svg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "April 9, 2003",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": " By ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Matt Mullenweg",
+                      "href": "https://profiles.wordpress.org/matt/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " in ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Meta",
+                      "href": "/category-meta",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-0-1",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Publicity and Validation",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-2",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Thanks to Christine for the links on ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Scriptygoddess",
+                      "href": "http://www.scriptygoddess.com/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " and ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Big Pink Cookie",
+                      "href": "http://www.bigpinkcookie.com/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ". Christine is a MT user but has been a strong supporter from day 0, she’s even on the ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "about page",
+                      "href": "https://wordpress.org/about/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "In other news the embarrassing validation errors have been taken care of. There might still be some pages on the support forums that I need to clean up, but the rest of the site should be good. Don’t be too shy to drop me an email if you notice a mistake.",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-4",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Share this:",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-5",
+          "objects": [
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-0-0-1",
+              "src": "/assets/svg-88739403f4.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-1-0-1",
+              "src": "/assets/svg-fa82bae552.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-2-0-1",
+              "src": "/assets/svg-24b1fa3c5e.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-3-0-1",
+              "src": "/assets/svg-8eb49b3b13.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-4-0-1",
+              "src": "/assets/svg-dc0aeb2726.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-5-0-1",
+              "src": "/assets/svg-7596997f24.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-6-0-1",
+              "src": "/assets/svg-816fd0d06a.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304publicityandvalidation-c-3-1-0-2-1-0-1-7-0-1",
+              "src": "/assets/svg-6a5f6f02dc.svg",
+              "alt": "",
+              "href": "/2003-04-publicity-and-validation"
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-6",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-2-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Previous",
+                      "href": "/2003-04-style-updates",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " ",
+                      "href": "/2003-04-style-updates",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "Style Updates",
+                      "href": "/2003-04-style-updates",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-2-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Next",
+                      "href": "/2003-04-the-7-release",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " ",
+                      "href": "/2003-04-the-7-release",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "The .7 Release",
+                      "href": "/2003-04-the-7-release",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304publicityandvalidation-7",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-1-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Subscribe to WordPress News",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Contribute to WordPress",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "WordPress is open-source software created by a global community. There are many ways to ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "get involved",
+                      "href": "https://make.wordpress.org/contribute/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", whether through code, design, documentation, and more.",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-1-0-0",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Email Address",
+                  "name": "email-address",
+                  "required": false
+                }
+              ],
+              "submit": "Subscribe"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-1-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " Join 21.7K other subscribers ",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "/2003-04-welcome": {
+      "key": "200304welcome",
+      "bodyClass": "page-200304welcome",
+      "footerClass": "site-footer f-200304welcome",
+      "seo": {
+        "title": "Welcome | WordPress News",
+        "description": "Welcome to the Wordpress development blog. Run by Wordpress itself, it will catalog what’s happening with the development. Think of it like a changelog with comments, permalinks, archives&#82…",
+        "canonical": "https://wordpress.org/news/2003-04-welcome"
+      },
+      "sections": [
+        {
+          "cls": "band b-200304welcome-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-200304welcome-c-3-0-1-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-0-1-2-1-0-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Categories",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "News",
+                      "href": "/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-0-1-2-1-0-0-1-0-0-1-0",
+              "src": "/assets/svg-87da38a224.svg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "April 6, 2003",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": " By ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Matt Mullenweg",
+                      "href": "https://profiles.wordpress.org/matt/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " in ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Meta",
+                      "href": "/category-meta",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-1-0-0-1",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Welcome",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-2",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-1-0-2-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Welcome to the WordPress development blog. Run by WordPress itself, it will catalog what’s happening with the development. Think of it like a changelog with comments, permalinks, archives…",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Share this:",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-4",
+          "objects": [
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-0-0-1",
+              "src": "/assets/svg-88739403f4.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-1-0-1",
+              "src": "/assets/svg-fa82bae552.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-2-0-1",
+              "src": "/assets/svg-24b1fa3c5e.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-3-0-1",
+              "src": "/assets/svg-8eb49b3b13.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-4-0-1",
+              "src": "/assets/svg-dc0aeb2726.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-5-0-1",
+              "src": "/assets/svg-7596997f24.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-6-0-1",
+              "src": "/assets/svg-816fd0d06a.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            },
+            {
+              "type": "svg",
+              "cls": "o o-200304welcome-c-3-1-0-2-1-0-1-7-0-1",
+              "src": "/assets/svg-6a5f6f02dc.svg",
+              "alt": "",
+              "href": "/2003-04-welcome"
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-5",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-2-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Next",
+                      "href": "/2003-04-comments-and-template",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " ",
+                      "href": "/2003-04-comments-and-template",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "br": true
+                    },
+                    {
+                      "text": "Comments and Template",
+                      "href": "/2003-04-comments-and-template",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-200304welcome-6",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-200304welcome-c-3-3-0-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304welcome-c-3-3-0-1-1-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-3-0-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Subscribe to WordPress News",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Contribute to WordPress",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-3-0-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "WordPress is open-source software created by a global community. There are many ways to ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "get involved",
+                      "href": "https://make.wordpress.org/contribute/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", whether through code, design, documentation, and more.",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "cls": "o o-200304welcome-c-3-3-0-1-0-1-0-0",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Email Address",
+                  "name": "email-address",
+                  "required": false
+                }
+              ],
+              "submit": "Subscribe"
+            },
+            {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-3-0-1-0-1-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " Join 21.7K other subscribers ",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "/": {
+      "key": "home",
+      "bodyClass": "page-home",
+      "footerClass": "site-footer f-home",
+      "seo": {
+        "title": "WordPress News | The latest news about WordPress and the WordPress community",
+        "description": "The latest news about WordPress and the WordPress community",
+        "canonical": "https://wordpress.org/news/"
+      },
+      "sections": [
+        {
+          "cls": "band b-home-0",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-0-1-2-1-0-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Categories",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "News",
+                      "href": "/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "svg",
+              "cls": "o o-home-c-3-0-1-2-1-0-0-1-0-0-1-0",
+              "src": "/assets/svg-87da38a224.svg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-1-1-0-0-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Latest release",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-1-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": " 7.2 ",
+                      "href": "/2026-12-vince",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-1-0-1-0-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 8, 2026",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-1-0-2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "See all releases",
+                      "href": "/category-releases",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-1-2-0-0-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Latest posts",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "WordPress Browser Extension Now Available for Firefox",
+                      "href": "/2026-12-wp-browser-extension-firefox",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-0-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Development",
+                      "href": "/category-development",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Features",
+                      "href": "/category-features",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Updates",
+                      "href": "/category-updates",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-0-0-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 17, 2026",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "The WordPress Ski Club Collection Is Now Available",
+                      "href": "/2026-12-wp-ski-club-collection",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-1-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Store",
+                      "href": "/category-store",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-1-0-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 16, 2026",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-2-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "WordCamp India 2027 is Coming to Ahmedabad",
+                      "href": "/2026-12-wc-india-coming-to-ahmedabad",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-2-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Community",
+                      "href": "/category-community",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Events",
+                      "href": "/category-events",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "WordCamp",
+                      "href": "/category-wordcamp",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-2-0-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 15, 2026",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-3-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "WordPress 7.2 “Vince”",
+                      "href": "/2026-12-vince",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-3-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Releases",
+                      "href": "/category-releases",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-3-0-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 8, 2026",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-4-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "WordPress 7.2 Release Candidate 4",
+                      "href": "/2026-12-wordpress-7-2-release-candidate-4",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "See all posts",
+                      "href": "/all-posts",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-4-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "General",
+                      "href": "/category-general",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Releases",
+                      "href": "/category-releases",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-2-0-1-4-0-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "December 1, 2026",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-3-0-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "People of WordPress",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-1-3-0-2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "See all people",
+                      "href": "/category-interviews",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-3-1-3-0-1-0-0-0",
+              "src": "/assets/look-c-3-1-3-0-1-0-0-0-768.png",
+              "alt": "Sunita Rai at WordCamp Asia"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-3-1-3-0-1-1-0-0",
+              "src": "/assets/look-c-3-1-3-0-1-1-0-0-768.png",
+              "alt": "Artemy Kaydash stood in front of water"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-3-1-3-0-1-2-0-0",
+              "src": "/assets/look-c-3-1-3-0-1-2-0-0-768.png",
+              "alt": "Ihtisham Zahoor in the moutains."
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-3-1-3-0-1-3-0-0",
+              "src": "/assets/look-c-3-1-3-0-1-3-0-0-768.png",
+              "alt": "Allison Dye"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-3-1-3-0-1-4-0-0",
+              "src": "/assets/look-c-3-1-3-0-1-4-0-0-768.png",
+              "alt": "Stefano with a laptop covered in WordPress event stickers"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-4",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-1-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Follow the code",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Find an event near you",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "There’s ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "a development blog",
+                      "href": "https://make.wordpress.org/core/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " and you can track active development in the ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "Trac timeline",
+                      "href": "https://core.trac.wordpress.org/timeline",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " that often has 20–30 updates per day.",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Check out the ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "WordCamp schedule",
+                      "href": "https://central.wordcamp.org/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": " and find your ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "local Meetup group",
+                      "href": "https://www.meetup.com/pro/wordpress",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": "! For more WordPress news, check out the ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "WordPress Planet",
+                      "href": "http://planet.wordpress.org/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ".",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-2-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-3-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-2-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Subscribe to WordPress News",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-3-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Contribute to WordPress",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-3-2-0-1-3-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "WordPress is open-source software created by a global community. There are many ways to ",
+                      "style": "color:rgb(0, 0, 0)"
+                    },
+                    {
+                      "text": "get involved",
+                      "href": "https://make.wordpress.org/contribute/",
+                      "style": "text-decoration:none;color:rgb(62, 88, 225)"
+                    },
+                    {
+                      "text": ", whether through code, design, documentation, and more.",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "form",
+              "cls": "o o-home-c-3-2-0-1-2-1-0-0",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Email Address",
+                  "name": "email-address",
+                  "required": false
+                }
+              ],
+              "submit": "Subscribe"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
