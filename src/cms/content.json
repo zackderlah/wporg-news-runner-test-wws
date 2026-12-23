@@ -3,6 +3,19 @@
     "name": "The latest news about WordPress and the WordPress community",
     "header": [
       {
+        "type": "svg",
+        "cls": "o o-h-h-0-0-0",
+        "src": "/assets/svg-8689f09106.svg",
+        "alt": "",
+        "href": "https://wordpress.org/"
+      },
+      {
+        "type": "bgimage",
+        "cls": "o o-h-h-2-0-bg",
+        "src": "/assets/55f3d3-search.svg",
+        "alt": ""
+      },
+      {
         "type": "box",
         "cls": "o o-h-h-0-0-bg"
       },
@@ -13,13 +26,6 @@
       {
         "type": "box",
         "cls": "o o-h-h-1-1-0-0-1-0-6-bg"
-      },
-      {
-        "type": "svg",
-        "cls": "o o-h-h-0-0-0",
-        "src": "/assets/svg-8689f09106.svg",
-        "alt": "",
-        "href": "https://wordpress.org/"
       },
       {
         "type": "text",
@@ -35,12 +41,6 @@
             ]
           }
         ]
-      },
-      {
-        "type": "bgimage",
-        "cls": "o o-h-h-2-0-bg",
-        "src": "/assets/55f3d3-search.svg",
-        "alt": ""
       },
       {
         "type": "text",
@@ -95,10 +95,6 @@
       }
     ],
     "footer": [
-      {
-        "type": "box",
-        "cls": "o o-f-f-2-bg"
-      },
       {
         "type": "text",
         "cls": "o o-f-f-0-0",
@@ -466,6 +462,10 @@
         "cls": "o o-f-f-2-0",
         "src": "/assets/svg-a31755cea4.svg",
         "alt": ""
+      },
+      {
+        "type": "box",
+        "cls": "o o-f-f-2-bg"
       }
     ],
     "fonts": [
@@ -488,6 +488,23 @@
           "cls": "band b-200304publicityandvalidation-0",
           "objects": [
             {
+              "type": "text",
+              "cls": "o o-200304publicityandvalidation-c-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "News",
+                      "href": "/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "type": "box",
               "cls": "o o-200304publicityandvalidation-c-3-0-1-bg"
             },
@@ -501,23 +518,6 @@
                     {
                       "text": "Categories",
                       "style": "color:rgb(255, 255, 255)"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "cls": "o o-200304publicityandvalidation-c-3-0-1-1-0",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "News",
-                      "href": "/",
-                      "target": "_self",
-                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
                     }
                   ]
                 }
@@ -796,14 +796,6 @@
           "cls": "band b-200304publicityandvalidation-7",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-bg"
-            },
-            {
-              "type": "box",
-              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-1-bg"
-            },
-            {
               "type": "text",
               "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-0",
               "blocks": [
@@ -887,6 +879,14 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304publicityandvalidation-c-3-3-0-1-1-bg"
             }
           ]
         }
@@ -906,6 +906,23 @@
           "cls": "band b-200304welcome-0",
           "objects": [
             {
+              "type": "text",
+              "cls": "o o-200304welcome-c-3-0-1-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "News",
+                      "href": "/",
+                      "target": "_self",
+                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "type": "box",
               "cls": "o o-200304welcome-c-3-0-1-bg"
             },
@@ -919,23 +936,6 @@
                     {
                       "text": "Categories",
                       "style": "color:rgb(255, 255, 255)"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "cls": "o o-200304welcome-c-3-0-1-1-0",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "News",
-                      "href": "/",
-                      "target": "_self",
-                      "style": "text-decoration:none;color:rgb(255, 255, 255)"
                     }
                   ]
                 }
@@ -1142,14 +1142,6 @@
           "cls": "band b-200304welcome-6",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-200304welcome-c-3-3-0-1-0-bg"
-            },
-            {
-              "type": "box",
-              "cls": "o o-200304welcome-c-3-3-0-1-1-bg"
-            },
-            {
               "type": "text",
               "cls": "o o-200304welcome-c-3-3-0-1-0-0",
               "blocks": [
@@ -1233,6 +1225,14 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304welcome-c-3-3-0-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-200304welcome-c-3-3-0-1-1-bg"
             }
           ]
         }
@@ -1253,21 +1253,6 @@
           "objects": [
             {
               "type": "text",
-              "cls": "o o-home-c-3-0-1-2-1-0-0-1-0-0-0",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "Categories",
-                      "style": "color:rgb(255, 255, 255)"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "text",
               "cls": "o o-home-c-3-0-1-1-0",
               "blocks": [
                 {
@@ -1284,6 +1269,21 @@
               ]
             },
             {
+              "type": "text",
+              "cls": "o o-home-c-3-0-1-2-1-0-0-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Categories",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "type": "svg",
               "cls": "o o-home-c-3-0-1-2-1-0-0-1-0-0-1-0",
               "src": "/assets/svg-87da38a224.svg",
@@ -1294,10 +1294,6 @@
         {
           "cls": "band b-home-1",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-1-1-0-0-bg"
-            },
             {
               "type": "text",
               "cls": "o o-home-c-3-1-1-0-0",
@@ -1359,16 +1355,16 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-1-1-0-0-bg"
             }
           ]
         },
         {
           "cls": "band b-home-2",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-1-2-0-0-bg"
-            },
             {
               "type": "text",
               "cls": "o o-home-c-3-1-2-0-0",
@@ -1684,6 +1680,10 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-1-2-0-0-bg"
             }
           ]
         },
@@ -1756,18 +1756,6 @@
         {
           "cls": "band b-home-4",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-2-0-1-bg"
-            },
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-2-0-1-0-bg"
-            },
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-2-0-1-1-bg"
-            },
             {
               "type": "text",
               "cls": "o o-home-c-3-2-0-1-0-0",
@@ -1874,14 +1862,6 @@
               ]
             },
             {
-              "type": "box",
-              "cls": "o o-home-c-3-2-0-1-2-bg"
-            },
-            {
-              "type": "box",
-              "cls": "o o-home-c-3-2-0-1-3-bg"
-            },
-            {
               "type": "text",
               "cls": "o o-home-c-3-2-0-1-2-0",
               "blocks": [
@@ -1950,6 +1930,26 @@
                 }
               ],
               "submit": "Subscribe"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-1-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-2-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-3-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-3-2-0-1-0-bg"
             }
           ]
         }
